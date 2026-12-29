@@ -6,7 +6,7 @@ I enjoy exploring how technology works, understanding complex systems, solving p
 
 ## About Me
 
-- 🎓 M.Sc. IMCA student with a Computer Science background.
+- 🎓 M.Sc. IMCA — Fergusson College, Pune (Final Semester — Pursuing).
 - 💻 Interested in full-stack development and software engineering.
 - 🐍 Completed a Python & Data Mining internship, gaining exposure to data-mining workflows and existing ML models.
 - 🤖 Exploring Artificial Intelligence, Machine Learning, Deep Learning, LLMs and Agentic AI.
