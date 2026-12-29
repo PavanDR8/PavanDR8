@@ -81,7 +81,6 @@ Artificial Intelligence · Machine Learning · Deep Learning · Large Language M
 
 - [LinkedIn](https://linkedin.com/in/pawan-rathaur-2933a5313)
 - [GitHub](https://github.com/PavanDR8)
-
 ---
 
 **Explore. Understand. Build. Improve.**
